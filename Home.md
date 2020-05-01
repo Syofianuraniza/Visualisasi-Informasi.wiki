@@ -8,4 +8,6 @@ Berikut ini merupakan catatan penting dalam pembuatan Project Visualisasi data p
 
 <Picture2 src="https://user-images.githubusercontent.com/56031402/80801234-e84ee180-8bd5-11ea-8076-3c6f15866497.png",width="80%">
 
+2. 
+
 
